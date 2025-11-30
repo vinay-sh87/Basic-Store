@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Store</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="main-containedr">
+      <header class="header">
+        <div class="logo">
+          <h1>Store</h1>
+        </div>
+        <div class="filter-group">
+          <div class="filters">
+            <!-- filters -->
+            <select name="" id="categoryFilter"></select>
+            <select name="" id="priceFilter"></select>
+          </div>
+        </div>
+        <div class="cart"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count">0</span></div>
+      </header>
+      <!-- store  -->
+      <div class="store-container">
+        <div class="products"></div>
+      </div>
+    </div>
+    <div class="cart-container">
+      <div class="cart-info">
+        <div class="cart-header">
+          <h2>Shopping Cart</h2>
+          <div class="total-items">0 items</div>
+        </div>
+        <div class="cart-items">
+          <!-- cart items  -->
+        </div>
+        <div class="cart-footer">
+          <p class="close-cart-btn"><i class="fa-solid fa-arrow-left-long"></i> Back to Shop</p>
+        </div>
+      </div>
+      <div class="cart-checkout">
+        <h3>Summary</h3>
+        <div class="checkout-header">
+          <div class="total-checkout-items">0 items</div>
+          <div class="total">$0</div>
+        </div>
+        <button class="checkout-btn">Checkout</button>
+      </div>
+    </div>
+    <script src="product.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
